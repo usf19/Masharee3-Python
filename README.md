@@ -1,34 +1,34 @@
 # 🐍 Python Mini Projects Portfolio
 
-مجموعة من المشاريع والتطبيقات البرمجية المصغرة باستخدام لغة **Python**. تهدف هذه المشاريع إلى تطبيق المفاهيم الأساسية والاحترافية للبرمجة مثل التحكم في التدفق (Control Flow)، الدوال (Functions)، الهياكل البياناتية (Data Structures)، والتعامل مع الملفات.
+A comprehensive collection of hands-on Python mini-projects designed to practice and apply fundamental programming concepts, control flow, data structures, and problem-solving techniques.
 
 ---
 
-## 🚀 المشاريع المضمنة (Included Projects)
+## 🚀 Included Projects
 
-تحتوي هذه Repository على المشاريع التالية:
+This repository contains the following mini-projects:
 
-* 🧮 **Calculator:** حاسبة تفاعلية لإجراء العمليات الحسابية الأساسية.
-* 📝 **To-Do List App:** تطبيق إدارة المهام اليومية مع إمكانية الإضافة والتعديل والحذف.
-* ⌛ **Pomodoro Time:** مؤقت لتقنية بومودورو للتركيز وإدارة الوقت.
-* 🎯 **Guess The Number & Guessing Game:** ألعاب تخمين الأرقام للتطبيق على التعامل مع المدخلات والـ Loops.
-* 📅 **Age in Days Calculator:** أداة لحساب العمر بالأيام والسنوات بدقة.
-* ❓ **Quiz Game:** لعبة أسئلة وإجابات تفاعلية لحساب النقاط والنتيجة.
-* ✍️ **Mad Libs:** لعبة تركيب الجمل والكلمات التفاعلية.
-* 🎥 **Youtube:** أداة/سكربت للتعامل مع برمجيات يوتيوب.
+* 🧮 **Calculator:** A simple interactive CLI calculator for basic arithmetic operations.
+* 📝 **To-Do List App:** A task management tool to add, view, and organize daily tasks.
+* ⌛ **Pomodoro Timer:** A productivity timer based on the Pomodoro Technique.
+* 🎯 **Guess The Number & Guessing Game:** Interactive games demonstrating loops and conditional logic.
+* 📅 **Age in Days Calculator:** A tool to accurately convert age into days and years.
+* ❓ **Quiz Game:** A interactive multiple-choice quiz app with score tracking.
+* ✍️ **Mad Libs:** A fun sentence-building interactive word game.
+* 🎥 **Youtube Script:** A Python script utility for handling YouTube-related logic.
 
 ---
 
-## 🛠️ التقنيات المستخدمة (Technologies Used)
+## 🛠️ Tech Stack & Tools
 
 * **Language:** Python 3.x
 * **Version Control:** Git & GitHub
 
 ---
 
-## 💻 طريقة التشغيل (How to Run)
+## 💻 How to Run Locally
 
-1. **قم بعمل Clone للـ Repository:**
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/usf19/Masharee3-Python.git](https://github.com/usf19/Masharee3-Python.git)
    
